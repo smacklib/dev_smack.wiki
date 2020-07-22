@@ -12,7 +12,7 @@ Configuration for uploads. The 313-PATs need to be real PATs with upload permiss
 				<httpHeaders>
 					<property>
 						<name>Authorization</name>
-						<value>Bearer 313d76d46b77475b5dc35f410e52dd2b8adb1352</value>
+						<value>Bearer 313...PAT</value>
 					</property>
 				</httpHeaders>
 			</configuration>
@@ -23,7 +23,7 @@ Configuration for uploads. The 313-PATs need to be real PATs with upload permiss
 		<server>
 			<id>github</id>
 			<username>michab66</username>
-			<password>313d76d46b77475b5dc35f410e52dd2b8adb1352</password>
+			<password>313...PAT</password>
 		</server>
 	</servers>
 </settings>
