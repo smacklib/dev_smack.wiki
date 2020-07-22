@@ -1,10 +1,10 @@
 Configuration for uploads. The 313-PATs need to be real PATs with upload permission from GitHub.
 
 ```
-
-...
-
 <settings>
+
+	...
+
 	<repositories>
 		<repository>
 			<id>github</id>
