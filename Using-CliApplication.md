@@ -28,7 +28,7 @@ The following gives more detail for each of the described functional areas.  Not
 The basic implementation of a command based on CliApplication takes always the same form:
 
 Create a class that has the same simple name as the cli name on the console command line. Simple name means that only the actual class name is taken into account for determining the command name, the package name is removed.
-The class has to extend com.daimler.tcu.console.CliApplication.  This makes the CliApplication APIs available for the implementation.
+The class has to extend com...CliApplication.  This makes the CliApplication APIs available for the implementation.
 The class has to implement the interface ConsoleCommand.  This is necessary for the discovery mechanism of the TCU console to find the command and offer it to console users.
 Finally, the main function implementation does always follow the pattern shown in the code below – call CliApplication.execute( String[] argv ) passing a reference to your class and the command line parameters.
 The following code gives an overview on all of the items above.
@@ -163,8 +163,8 @@ Per subcommand help is defined by defining a public static String attribute name
 package com.smack.demo;
 
 import java.io.File;
-import com.daimler.tcu.console.CliApplication;
-import com.daimler.tcu.console.ConsoleCommand;
+import com...CliApplication;
+import com...ConsoleCommand;
 /**
  * Test default command handling.
  */
@@ -194,8 +194,8 @@ public class CliTest_1 extends CliApplication{
 ```
 
 package com.smack.demo;
-import com.daimler.tcu.console.CliApplication;
-import com.daimler.tcu.console.ConsoleCommand;
+import com...CliApplication;
+import com...ConsoleCommand;
 /**
  * Test default command handling.
  */
