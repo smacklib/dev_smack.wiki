@@ -1,26 +1,10 @@
 Configuration for uploads. The 313-PATs need to be real PATs with upload permission from GitHub.
 
 ```
-<settings>
-	<proxies>
-		<proxy>
-			<id>tss-proxy-https</id>
-			<active>true</active>
-			<protocol>https</protocol>
-			<host>localhost</host>
-			<port>3128</port>
-			<nonProxyHosts>*.detss.corpintra.net</nonProxyHosts>
-		</proxy>
-		<proxy>
-			<id>tss-proxy-http</id>
-			<active>true</active>
-			<protocol>http</protocol>
-			<host>localhost</host>
-			<port>3128</port>
-			<nonProxyHosts>*.detss.corpintra.net</nonProxyHosts>
-		</proxy>
-	</proxies>
 
+...
+
+<settings>
 	<repositories>
 		<repository>
 			<id>github</id>
