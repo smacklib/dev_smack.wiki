@@ -68,28 +68,33 @@ public class Device extends CliApplication {
  
     ...
 
-    public void cmdPing( String component )
+    @Command
+    public void ping( String component )
     {
         ...
     }
  
-    public void cmdListCfg( String component )
-    {
-        ...
-    }
-    public void cmdListCfg()
+    @Command
+    public void listCfg( String component )
     {
         ...
     }
 
-    public void cmdFlash( String component, File file )
+    @Command
+    public void listCfg()
+    {
+        ...
+    }
+
+    @Command
+    public void flash( String component, File file )
     {
         ...
     }
 
     public static void main(String[] argv)
     {
-        execute( Lin.class, argv );
+        launch( Device::new, argv );
     }
 }
 ```
