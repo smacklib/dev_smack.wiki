@@ -1,3 +1,5 @@
+Configuration for uploads. The 313-PATs need to be real PATs with upload permission from GitHub.
+
 ```
 <settings>
 	<proxies>
@@ -30,19 +32,15 @@
 					</property>
 				</httpHeaders>
 			</configuration>
-	  <!--
-		<name>GitHub michab66 Apache Maven Packages</name>
-          <url>https://maven.pkg.github.com/michab66/dev_smack</url> -->
 		</repository>
 	</repositories>
 	  
 	<servers>
-      <server>
-        <id>github</id>
-        <username>michab66</username>
-        <password>313d76d46b77475b5dc35f410e52dd2b8adb1352</password>
-      </server>
-    </servers>
+		<server>
+			<id>github</id>
+			<username>michab66</username>
+			<password>313d76d46b77475b5dc35f410e52dd2b8adb1352</password>
+		</server>
+	</servers>
 </settings>
-
 ```
