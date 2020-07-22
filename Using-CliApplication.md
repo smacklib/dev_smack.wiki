@@ -42,7 +42,7 @@ public final class Demo extends CliApplication {
     ...
     public static void main(String[] argv)
     {
-        execute( Demo.class, argv );
+        launch( Demo::new, argv );
     }
 }
 ```
