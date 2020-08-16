@@ -1,7 +1,7 @@
 # Overview
 To simplify the development of console commands Smack offers a base class CliApplication that significantly simplifies development of console commands.  It has the following goals:
 
-* Reduced effort, since common problems like command line parsing are not required to be solved over and over again.
+* Reduced effort, since common problems like command line parsing do not have to be solved over and over again.
 * Better quality (1), since shared code is implicitly better tested than any code that is written from scratch.
 * Simpler command implementation, since one can concentrate on the actual functionality to be implemented, not the boring but required building blocks.
 * Better quality (2), since a simpler implementation results in more understandable code and thus a reduced implementation error probability.
