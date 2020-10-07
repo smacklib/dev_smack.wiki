@@ -28,8 +28,8 @@ In this file add the GitHub server:
 <servers>
   <server>
     <id>github</id>
-    <username>michab66</username>
-    <password>990e9860___PAT__704c2a</password>
+    <username>donduck</username>
+    <password>313___PAT__c2a</password>
   </server>
 </servers>
 ```
