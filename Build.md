@@ -1,4 +1,4 @@
-# Uploading to GitHub packages
+# Uploading to [GitHub packages](https://docs.github.com/en/free-pro-team@latest/packages)
 
 Smack's pom.xml has already the required section under `distributionManagement`:
 
