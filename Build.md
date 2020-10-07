@@ -1,3 +1,19 @@
+# Uploading to GitHub packages
+
+The original pom.xml has already the required section under `distributionManagement`:
+
+```
+  <distributionManagement>
+   ...
+   <repository>
+     <id>github</id>
+     <name>GitHub Apache Maven Packages</name>
+     <url>https://maven.pkg.github.com/michab66/dev_smack</url>
+   </repository>
+   ...
+  </distributionManagement>
+```
+
 # Windows and Java
 A problem on Windows is that the default path to JAVA_HOME does contain spaces.  A solution is to create a directory `c:\links` and place softlinks to the respective Java installations there.  The command to use is `mklink`.  See the example below:
 
