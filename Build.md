@@ -1,6 +1,6 @@
 # Uploading to GitHub packages
 
-The original pom.xml has already the required section under `distributionManagement`:
+Smack's pom.xml has already the required section under `distributionManagement`:
 
 ```
   <distributionManagement>
@@ -13,6 +13,8 @@ The original pom.xml has already the required section under `distributionManagem
    ...
   </distributionManagement>
 ```
+
+In addition make sure that you configured repository access as described on the [Consuming Smack]() page.  The difference is that you need a PAT with upload rights.
 
 # Windows and Java
 A problem on Windows is that the default path to JAVA_HOME does contain spaces.  A solution is to create a directory `c:\links` and place softlinks to the respective Java installations there.  The command to use is `mklink`.  See the example below:
