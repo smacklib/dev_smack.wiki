@@ -11,7 +11,7 @@ Add the repository to the distributionManagement element:
    <repository>
      <id>github</id>
      <name>GitHub Apache Maven Packages</name>
-     <url>https://maven.pkg.github.com/michab66/dev_smack</url>
+     <url>https://maven.pkg.github.com/smacklib/dev_smack</url>
    </repository>
 
    ...
