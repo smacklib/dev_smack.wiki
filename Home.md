@@ -1,3 +1,9 @@
+* Cli Application
+* XML Support
+* Resource management and localization.
+* Misc
+
+
 Configuration for uploads. The 313-PATs need to be real PATs with upload permission from GitHub.
 
 ```
