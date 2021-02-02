@@ -19,29 +19,13 @@ In addition make sure that you configured repository access as described on the 
 
 ```
 <settings>
-
-	...
-
-	<repositories>
-		<repository>
-			<id>github</id>
-			<configuration>
-				<httpHeaders>
-					<property>
-						<name>Authorization</name>
-						<value>Bearer 313...PAT</value>
-					</property>
-				</httpHeaders>
-			</configuration>
-		</repository>
-	</repositories>
-	  
-	<servers>
-		<server>
-			<id>github</id>
-			<username>michab66</username>
-			<password>313...PAT</password>
-		</server>
+    ...
+        <servers>
+            <server>
+                <id>github</id>
+                <username>michab66</username>
+                <password>313...PAT</password>
+                </server>
 	</servers>
 </settings>
 ```
