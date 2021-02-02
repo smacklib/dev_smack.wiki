@@ -3,7 +3,7 @@
 * Resource management and localization.
 * Misc
 
-
+# Consuming Smack
 Configuration for uploads. The 313-PATs need to be real PATs with upload permission from GitHub.
 
 ```
