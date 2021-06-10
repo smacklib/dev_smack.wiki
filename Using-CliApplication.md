@@ -27,7 +27,7 @@ The following gives more detail for each of the described functional areas.  Not
 # Basic Concepts
 The basic implementation of a command based on CliApplication takes always the same form:
 
-Create a class that has the same simple name as the cli name on the console command line. Simple name means that only the actual class name is taken into account for determining the command name, the package name is removed.
+Create a class that has the same simple name as the cli name on the console command line. _Simple name_ means that only the actual class name is taken into account for determining the command name, the package name is removed.
 The class has to extend com...CliApplication.  This makes the CliApplication APIs available for the implementation.
 The class has to implement the interface ConsoleCommand.  This is necessary for the discovery mechanism of the TCU console to find the command and offer it to console users.
 Finally, the main function implementation does always follow the pattern shown in the code below – call CliApplication.execute( String[] argv ) passing a reference to your class and the command line parameters.
