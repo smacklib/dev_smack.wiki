@@ -20,7 +20,7 @@ In the hope that the above is motivation enough, let's see the functional areas 
 
 * Error handling – The system offers a simple error handling model based on Java exceptions that in many cases does not require additional coding effort for error message output. Just let the exception fly and trust the system to nicely print the message.
 
-* Help output – CliApplication generates for every command an online help accessible by a question mark and uses this same information to validate the command lines. Imagine that your docs are never out of sync with the implementation...
+* Help output – CliApplication generates for every command a help page accessible by a question mark and uses this same information to validate the command lines. Imagine that your docs are never out of sync with the implementation...
 
 The following gives more detail for each of the described functional areas.  Note that it is also helpful to have a look at the interface of the implementation that defines all the details that are not discussed here.
 
