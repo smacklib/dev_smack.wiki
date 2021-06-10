@@ -99,7 +99,7 @@ public class Device extends CliApplication {
 }
 ```
 
-Each subfunction is implemented by a public operation that has the name of the command and carries the @Command annotation.  The first argument of the command line and the number of remaining arguments is used to select the operation that is called. That is, it is possible to have more than a single subfunction with a single name as long as the length of the parameter list differs. Note that only the length of the parameter list is taken into account for the operation dispatch, the types are not used.  In the previous example 'flash' is an overlayed command where the selection of the command invoked is based on the passed parameters.
+Each subfunction is implemented by a public operation that has the name of the command and carries the `@Command` annotation.  The first argument of the command line and the number of remaining arguments is used to select the operation that is called. That is, it is possible to have more than a single subfunction with a single name as long as the length of the parameter list differs. Note that only the length of the parameter list is taken into account for the operation dispatch, the types are not used.  In the previous example 'flash' is an overlayed command where the selection of the command invoked is based on the passed parameters.
 
 ## Argument mapping
 As soon as a target operation is identified an argument conversion is performed. In this step the implementation tries to convert the parameters given on the command line to the parameter types expected by the target operation. This conversion mechanism offers an automatic conversion for the following types:
