@@ -34,4 +34,4 @@ In this file add the GitHub server:
 </servers>
 ```
 
-Note that currently no public/anonymous access is possible (see this [discussion](https://github.community/t/download-from-github-package-registry-without-authentication/14407/44). Create a PAT for downloading.
+Note that currently no public/anonymous access is possible (see this [discussion](https://github.community/t/download-from-github-package-registry-without-authentication/14407/44)). Create a PAT for downloading.
