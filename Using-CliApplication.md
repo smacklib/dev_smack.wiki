@@ -1,19 +1,9 @@
 # Overview
-To simplify the development of console commands Smack offers the `CliApplication`-base class that significantly simplifies development of console commands.  It has the following goals:
+To simplify the development of console commands Smack offers the `CliApplication`-base class that significantly simplifies development of console commands.  It has the following functions:
 
-* Reduced effort, since common problems like command line parsing do not have to be solved over and over again.
-* Better quality (1), since shared code is implicitly better tested than any code that is written from scratch.
-* Simpler command implementation, since one can concentrate on the actual functionality to be implemented, not the boring but required building blocks.
-* Higher efficiency, since the shared code is loaded into memory only once and not for each command.
-* Higher agility, since conceptual changes, like for example a change in the output stream handling can be done in a single place, changing the behavior of all commands using the system.
-* Better usability.  Last but not least, since all commands share common usage patterns they are simpler for the user to understand.
+* Command line parameter parsing – One of the main functions of CliApplication is to offer a comfortable and simple strategy to offer command functionality. Command line parsing is based on a sub-command system as offered by tools like the Java keytool.
 
-In the hope that the above is motivation enough, let's see the functional areas where the base class offers support for console command implementations.
-
-# Functional areas
-* Command Line parameter parsing – One of the main functions of CliApplication is to offer a comfortable and simple strategy to offer command functionality. Command line parsing is based on a sub-command system as offered by tools like the Java keytool.
-
-* Command Line parameter type transformations – This is the ability to convert the string-based parameters passed on the command line to the data types used in the implementation.  Common types like integers get converted and validated automatically.  Imagine that you never again have to code parsing a string into an integer value...
+* Command line parameter type transformations – This is the ability to convert the string-based parameters passed on the command line to the data types used in the implementation.  Common types like integers get converted and validated automatically.  Imagine that you never again have to code parsing a string into an integer value...
 
 * Console IO – The system offers unified io streams equivalent to stdin, stdout, stderr.
 
