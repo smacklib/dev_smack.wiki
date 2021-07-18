@@ -4,7 +4,6 @@ To simplify the development of console commands Smack offers the `CliApplication
 * Reduced effort, since common problems like command line parsing do not have to be solved over and over again.
 * Better quality (1), since shared code is implicitly better tested than any code that is written from scratch.
 * Simpler command implementation, since one can concentrate on the actual functionality to be implemented, not the boring but required building blocks.
-* Better quality (2), since a simpler implementation results in more understandable code and thus a reduced implementation error probability.
 * Higher efficiency, since the shared code is loaded into memory only once and not for each command.
 * Higher agility, since conceptual changes, like for example a change in the output stream handling can be done in a single place, changing the behavior of all commands using the system.
 * Better usability.  Last but not least, since all commands share common usage patterns they are simpler for the user to understand.
@@ -106,8 +105,8 @@ As soon as a target operation is identified an argument conversion is performed.
 Integer types: Use int in the type declaration. The respective command line argument is converted using Long#decode(), this allows to pass the arguments in decimal or hex format.
 Boolean types: Use boolean in the type declaration. Boolean values show up as the literal strings 'true' or 'false' on the command line.
 String types: This is the trivial conversion. Note that strings containing spaces can be passed using double quotes like "Donald Duck" (this is actually a functionality that we got for free from the console command line parser.)
-File type: Use java.io.File in the type declaration. The file is checked to exist.
-If the type conversion fails, then an error message is printed and command execution is stopped. If type conversion is successful, then the operation is called, if the passed arguements are object types the operation is always called with non-null instances of the types. Note that while a string is guaranteed not to be null, it may be empty.
+File type: Use `java.io.File` in the type declaration. The file is checked to exist.
+If the type conversion fails, then an error message is printed and command execution is stopped. If type conversion is successful, then the operation is called, if the passed arguments are object types the operation is always called with non-null instances of the types. Note that while a string is guaranteed not to be null, it may be empty.
 
 The conversion mechanism can be extended by the application.
 
@@ -115,11 +114,7 @@ The conversion mechanism can be extended by the application.
 Sometimes the subcommand mapping strategy is not required. In this case a second command mapping strategy is suported, mapping the passed command line directly to operations named 'defaultCmd( ... )'. The argument mapping is the same as above. See the examples CliTest_1 and CliTest_2 below.
 
 ## Console IO
-The base class offers the operation cliOut() for accessing the standard out stream used to write console messages. The operations cliErr() returns the error stream used for printing error messages.
-
-The handling of these streams may change in the future, by using the above operations to access the streams this does not impact the command implementation.
-
-Do not use the standard streams offered by java.lang.System.
+The base class offers the operations `out(...)` for accessing the standard out stream used to write console messages. The operations `err(...)` return the error stream used for printing error messages.
 
 ## Error Handling
 All commands are allowed to throw exceptions. If an exception is thrown, it is catched by the CliApplication runtime and its message text is presented nicely to the user.  This allows an implementation to simply throw an Exception in error cases and rely on CliApplication to present the error message and terminate the application.  For the lazy this can be used by just simply not catching exceptions, since it is guaranteed that there's a handler in place transforming the exception to an error message in the console.
