@@ -136,9 +136,6 @@ public final class Cat extends CliApplication
  
 
 ## Help Output
-General command help is configured by defining a public static String attribute named <lowerCaseClassName>Doc in the class implementation.
-
-Per subcommand help is defined by defining a public static String attribute named cmd<subcommandName><numberOfParameters>Doc.
 
 ## Examples
  
