@@ -37,4 +37,4 @@ A problem on Windows is that the default path to JAVA_HOME does contain spaces. 
 `set JAVA_HOME=c:\links\jdk11`  
 `PATH=%JAVA_HOME%\bin`  
 
-Note that for switching sdks `PATH` as well as `JAVA_HOME` need to be updated.
+Note that for switching jdks `PATH` as well as `JAVA_HOME` need to be updated.
