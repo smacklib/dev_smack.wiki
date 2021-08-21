@@ -23,7 +23,7 @@ Add the repository to the distributionManagement element:
 
 'settings.xml' is normally located in your .m2 folder that is in your home dir. If it does not exist, which is the default, then you can find a canonical empty settings.xml in the [Maven Settings Reference](http://maven.apache.org/settings.html).
 
-In this file add the GitHub server:
+In this file add the GitHub server and a personal access token (PAT) that you generated on GitHub:
 ```
 <servers>
   <server>
