@@ -14,7 +14,7 @@ To simplify the development of console commands Smack offers the `CliApplication
 The following gives more detail for each of the described functional areas.  Note that it is also helpful to have a look at the interface of the implementation that defines all the details that are not discussed here.
 
 # Basic Concepts
-The basic implementation of a command based on CliApplication takes always the same form:
+The basic implementation of a command based on `CliApplication` takes always the same form:
 
 Create a class that has the same simple name as the cli name on the console command line. _Simple name_ means that only the actual class name is taken into account for determining the command name, the package name is removed.
 The class has to extend com...CliApplication.  This makes the CliApplication APIs available for the implementation.
@@ -35,7 +35,7 @@ public final class Demo extends CliApplication {
 }
 ```
 
-The class extending CliApplication is required to offer a default constructor.  This can be used as usual for instance-specific initialisation tasks. Note that CliApplication-based commands are executed as object instances, not as static implementations.
+The class extending `CliApplication` is required to offer a default constructor.  This can be used as usual for instance-specific initialisation tasks. Note that CliApplication-based commands are executed as object instances, not as static implementations.
 
 ## Command Line Parameter Parsing
 One implementation goal of CliCommand is to offer a way to map a given command line to a corresponding operation call in the implementation of the command.
