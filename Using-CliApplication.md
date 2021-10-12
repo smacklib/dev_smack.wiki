@@ -43,11 +43,11 @@ One implementation goal of CliCommand is to offer a way to map a given command l
 ## Subcommand system
 This mapping strategy is used to partition a command into subcommands which is usually done for commands that want to offer a set of related operations.  In this case a command can offer a keyword facility on the command line that allows to specify the requested subfunction.
 
-For example the cli command 'device' offers the sub-commands 'flash', 'ping', 'listcfg', to name just a few. Each command has the ability to add further subfunction-specific parameters. The following are valid command lines:
+For example the cli command 'device' offers the sub-commands 'flash', 'ping', 'listcfg'. Each command has the ability to add further subfunction-specific parameters. The following are valid command lines:
 
-device ping NFC
-device listcfg RELAY
-device flash NFC /app/atop/nfc_18_24.fhex
+* device ping NFC
+* device listcfg RELAY
+* device flash NFC /app/atop/nfc_18_24.fhex
 
 The outline of the sourcecode for this command is shown below:
 
