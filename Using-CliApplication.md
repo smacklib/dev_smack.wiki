@@ -92,10 +92,11 @@ Each subfunction is implemented by a public operation that has the name of the c
 ## Argument mapping
 As soon as a target operation is identified an argument conversion is performed. In this step the implementation tries to convert the parameters given on the command line to the parameter types expected by the target operation. This conversion mechanism offers an automatic conversion for the following types:
 
-Integer types: Use int in the type declaration. The respective command line argument is converted using Long#decode(), this allows to pass the arguments in decimal or hex format.
-Boolean types: Use boolean in the type declaration. Boolean values show up as the literal strings 'true' or 'false' on the command line.
-String types: This is the trivial conversion. Note that strings containing spaces can be passed using double quotes like "Donald Duck" (this is actually a functionality that we got for free from the console command line parser.)
-File type: Use `java.io.File` in the type declaration. The file is checked to exist.
+* Integer types: Use int in the type declaration. The respective command line argument is converted using Long#decode(), this allows to pass the arguments in decimal or hex format.
+* Boolean types: Use boolean in the type declaration. Boolean values show up as the literal strings 'true' or 'false' on the command line.
+* String types: This is the trivial conversion. Note that strings containing spaces can be passed using double quotes like "Donald Duck" (this is actually a functionality that we got for free from the console command line parser.)
+* File type: Use `java.io.File` in the type declaration. The file is checked to exist.
+
 If the type conversion fails, then an error message is printed and command execution is stopped. If type conversion is successful, then the operation is called, if the passed arguments are object types the operation is always called with non-null instances of the types. Note that while a string is guaranteed not to be null, it may be empty.
 
 The conversion mechanism can be extended by the application.
