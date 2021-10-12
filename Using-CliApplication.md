@@ -1,7 +1,7 @@
 # Overview
 To simplify the development of console commands Smack offers the `CliApplication`-base class that significantly simplifies development of console commands.  It has the following functions:
 
-* Command line parameter parsing – One of the main functions of CliApplication is to offer a comfortable and simple strategy to offer command functionality. Command line parsing is based on a sub-command system as offered by tools like the Java keytool.
+* Command line parameter parsing – One of the main functions of `CliApplication` is to offer a comfortable and simple strategy to offer command functionality. Command line parsing is based on a sub-command system as offered by tools like the Java keytool.
 
 * Command line parameter type transformations – This is the ability to convert the string-based parameters passed on the command line to the data types used in the implementation.  Common types like integers get converted and validated automatically.  Imagine that you never again have to code parsing a string into an integer value...
 
@@ -17,7 +17,7 @@ The following gives more detail for each of the described functional areas.  Not
 The basic implementation of a command based on `CliApplication` takes always the same form:
 
 Create a class that has the same simple name as the cli name on the console command line. _Simple name_ means that only the actual class name is taken into account for determining the command name, the package name is removed.
-The class has to extend com...CliApplication.  This makes the CliApplication APIs available for the implementation.
+The class has to extend com...CliApplication.  This makes the `CliApplication` APIs available for the implementation.
 Finally, the main function implementation does always follow the pattern shown in the code below – call `CliApplication.launch( ... )` passing a reference to your class' constructor and the command line parameters.
 The following code gives an overview on all of the items above.
 
@@ -38,7 +38,7 @@ public final class Demo extends CliApplication {
 The class extending `CliApplication` is required to offer a default constructor.  This can be used as usual for instance-specific initialisation tasks. Note that CliApplication-based commands are executed as object instances, not as static implementations.
 
 ## Command Line Parameter Parsing
-One implementation goal of CliCommand is to offer a way to map a given command line to a corresponding operation call in the implementation of the command.
+One implementation goal of `CliApplication` is to offer a way to map a given command line to a corresponding operation call in the implementation of the command.
 
 ## Subcommand system
 This mapping strategy is used to partition a command into subcommands which is usually done for commands that want to offer a set of related operations.  In this case a command can offer a keyword facility on the command line that allows to specify the requested subfunction.
@@ -102,19 +102,19 @@ If the type conversion fails, then an error message is printed and command execu
 The conversion mechanism can be extended by the application.
 
 ## Default command system
-Sometimes the subcommand mapping strategy is not required. In this case a second command mapping strategy is suported, mapping the passed command line directly to operations named 'defaultCmd( ... )'. The argument mapping is the same as above. See the examples CliTest_1 and CliTest_2 below.
+Sometimes the subcommand mapping strategy is not required. In this case a second command mapping strategy is supported, mapping the passed command line directly to operations named 'defaultCmd( ... )'. The argument mapping is the same as above. See the examples CliTest_1 and CliTest_2 below.
 
 ## Console IO
 The base class offers the operations `out(...)` for accessing the standard out stream used to write console messages. The operations `err(...)` return the error stream used for printing error messages.
 
 ## Error Handling
-All commands are allowed to throw exceptions. If an exception is thrown, it is catched by the CliApplication runtime and its message text is presented nicely to the user.  This allows an implementation to simply throw an Exception in error cases and rely on CliApplication to present the error message and terminate the application.  For the lazy this can be used by just simply not catching exceptions, since it is guaranteed that there's a handler in place transforming the exception to an error message in the console.
+All commands are allowed to throw exceptions. If an exception is thrown, it is catched by the `CliApplication` runtime and its message text is presented nicely to the user.  This allows an implementation to simply throw an Exception in error cases and rely on CliApplication to present the error message and terminate the application.  For the lazy this can be used by just simply not catching exceptions, since it is guaranteed that there's a handler in place transforming the exception to an error message in the console.
 
 Command implementations should ensure that the message of the thrown exception is set to a user presentable value. If the message is not set then the name of the exception is printed in the error message.
 
 Normal exceptions are written to cliErr and logged FINE. Less formally, this translates to the exception message is written to the user console and normally not logged.
 
-Runtime exceptions are written to cliErr including a stacktrace and logged SEVERE. Note that this should be understood as debugging support for a command implementer. Runtime exceptions should not be part of the finished command.
+Runtime exceptions are written to cliErr including a stack trace and logged SEVERE. Note that this should be understood as debugging support for a command implementer. Runtime exceptions should not be part of the finished command.
 
  
 ```
