@@ -69,7 +69,23 @@ Now let's try the 'add' command ...
 313
 >
 ```
-Adds the numbers and prints the result.  Pretty much what we expected.  What happened behind the scenes?  `CliApplication` parsed the command line, found 'add' as the command selector which matched the @Command-annotated operation 'add'.  The remaining arguments from the command line were then converted to the parameter types expected by `add(int a, int b)` and the operation was called.
+Adds the numbers and prints the result.  Pretty much what we expected.  
+What happened behind the scenes?  `CliApplication` parsed the command line, found 'add' as the command selector which matched the @Command-annotated operation 'add'.  The remaining arguments from the command line were then converted to the parameter types expected by `add(int a, int b)` and the operation was called. Cool again.
+
+For completeness we also try the 'concat' command ...
+```
+> java -jar Demo.jar concat wonder land
+wonderland
+>
+```
+Not much to say. Does what we expect and what a good cli should do!
+
+But how about errors?  Let's try to 'add' 1 and 'two' ...
+```
+> java -jar Demo.jar add 1 two
+Command 'add' failed. Cannot convert 'two' to integer.
+>
+```
 
 
 
