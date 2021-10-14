@@ -13,7 +13,7 @@ To simplify the development of console commands Smack offers the `CliApplication
 
 The following gives more detail for each of the described functional areas.  Note that it is also helpful to have a look at the interface of the implementation that defines all the details that are not discussed here.
 
-# Basic Concepts
+# CliApplication Basics
 The basic implementation of a command based on `CliApplication` takes always the same form:
 
 First create a class that has the same simple name as the cli name on the console command line. _Simple name_ means that only the actual class name is taken into account for determining the command name, the package name is removed.
@@ -31,16 +31,14 @@ The following code gives an overview on all of the items above.
  */
 public final class Demo extends CliApplication {
  
-    @Command
-    public add( int a, int b )
-    {
+    @Command public add( int a, int b ) {
+        System.out.println( a + b );
+    }
+    @Command public concat( String a, String b ) {
         System.out.println( a + b );
     }
 
-    ...
-
-    public static void main(String[] argv)
-    {
+    public static void main(String[] argv) {
         launch( Demo::new, argv );
     }
 }
