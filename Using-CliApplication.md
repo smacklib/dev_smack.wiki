@@ -35,10 +35,10 @@ import org.smack.application.CliApplication;
 
 public final class Demo extends CliApplication {
  
-    @Command public add( int a, int b ) {
+    @Command public void add( int a, int b ) {
         System.out.println( a + b );
     }
-    @Command public concat( String a, String b ) {
+    @Command public void concat( String a, String b ) {
         System.out.println( a + b );
     }
 
