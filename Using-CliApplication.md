@@ -21,14 +21,18 @@ The class has to extend `org.smack.application.CliApplication`.  This makes the 
 
 Then mark the operations that should be callable from the command line with the `@Command`-annotation.  
 
-Finally, in the main function call `launch( ... )`, passing a reference to your class' constructor and the command line parameters.  
+Finally, in the main function call `launch( ... )`, passing a reference to your class' constructor and the command line parameters.  If your class has no constructor this is fine since the Java compiler in this case generates an empty default constructor.
 
 The following code gives an overview on all of the items above.
 
 ```
-/**
+/*
  * CliApplication demo.
  */
+package smack.examples;
+
+import org.smack.application.CliApplication;
+
 public final class Demo extends CliApplication {
  
     @Command public add( int a, int b ) {
