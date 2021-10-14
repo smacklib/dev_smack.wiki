@@ -101,16 +101,15 @@ public class Device extends CliApplication {
 Each subfunction is implemented by a public operation that has the name of the command and is marked by the `@Command` annotation.  The first argument of the command line and the number of remaining arguments is used to select the operation that is called. That is, it is possible to have more than a single subfunction with a single name as long as the length of the parameter list differs. Note that only the length of the parameter list is taken into account for the operation dispatch, the types are not used.  In the previous example 'flash' is an overlayed command where the selection of the command invoked is based on the passed parameters.
 
 ## Argument mapping
-As soon as a target operation is identified an argument conversion is performed. In this step the implementation tries to convert the parameters given on the command line to the parameter types expected by the target operation. This conversion mechanism offers an automatic conversion for the following types:
+As soon as the target operation is identified, an argument conversion is performed. In this step the implementation tries to convert the parameters given on the command line to the parameter types expected by the target operation. This conversion mechanism offers an automatic conversion for the following types:
 
-* Integer types: Use int in the type declaration. The respective command line argument is converted using Long#decode(), this allows to pass the arguments in decimal or hex format.
-* Boolean types: Use boolean in the type declaration. Boolean values show up as the literal strings 'true' or 'false' on the command line.
-* String types: This is the trivial conversion. Note that strings containing spaces can be passed using double quotes like "Donald Duck" (this is actually a functionality that we got for free from the console command line parser.)
-* File type: Use `java.io.File` in the type declaration. The file is checked to exist.
+* Java primitive types: All primitives are converted.  The integer-primitives accept decimal values like '313' and hex values like '0xb'.  Boolean values support 'true' and 'false' as valid values.
+* String types: The trivial conversion. Note that strings containing spaces can be passed using double quotes like "Donald Duck".
+* File type: Use `java.io.File` in the type declaration. The file is checked to exist, if it does not exist then an error is signaled.
 
-If the type conversion fails, then an error message is printed and command execution is stopped. If type conversion is successful, then the operation is called, if the passed arguments are object types the operation is always called with non-null instances of the types. Note that while a string is guaranteed not to be null, it may be empty.
+If type conversion fails, then an error message is printed and the cli terminates.  Otherwise the selected operation is called with the converted argument values.
 
-The conversion mechanism can be extended by the application.
+The conversion mechanism can be extended by the application.  See `CliApplication#addConverter(...)`.
 
 ## Default command system
 Sometimes the subcommand mapping strategy is not required. In this case a second command mapping strategy is supported, mapping the passed command line directly to operations named 'defaultCmd( ... )'. The argument mapping is the same as above. See the examples CliTest_1 and CliTest_2 below.
