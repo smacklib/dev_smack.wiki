@@ -46,7 +46,7 @@ public final class Demo extends CliApplication {
 }
 ```
 
-The class extending `CliApplication` is required to offer a default constructor.  This can be used as usual for instance-specific initialisation tasks. Note that CliApplication-based commands are executed as object instances, not as static implementations.
+The class extending `CliApplication` is required to offer a default constructor.  This can be used for instance-specific initialisation tasks since `CliApplication`-based commands are executed as object instances, not as static implementations.
 
 ## Command Line Parameter Parsing
 One implementation goal of `CliApplication` is to offer a way to map a given command line to a corresponding operation call in the implementation of the command.
