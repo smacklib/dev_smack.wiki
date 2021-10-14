@@ -16,8 +16,11 @@ The following gives more detail for each of the described functional areas.  Not
 # Basic Concepts
 The basic implementation of a command based on `CliApplication` takes always the same form:
 
-Create a class that has the same simple name as the cli name on the console command line. _Simple name_ means that only the actual class name is taken into account for determining the command name, the package name is removed.
-The class has to extend com...CliApplication.  This makes the `CliApplication` APIs available for the implementation.
+First create a class that has the same simple name as the cli name on the console command line. _Simple name_ means that only the actual class name is taken into account for determining the command name, the package name is removed.
+The class has to extend `org.smack.application.CliApplication`.  This makes the `CliApplication` APIs available for the implementation.  
+
+Then mark the operations that should be callable from the command line with the `@Command`-annotation.  
+
 Finally, the main function implementation does always follow the pattern shown in the code below – call `CliApplication.launch( ... )` passing a reference to your class' constructor and the command line parameters.
 The following code gives an overview on all of the items above.
 
