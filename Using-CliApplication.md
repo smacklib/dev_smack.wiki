@@ -50,6 +50,31 @@ public final class Demo extends CliApplication {
 
 The class extending `CliApplication` is required to offer a default constructor.  This can be used for instance-specific initialisation tasks since `CliApplication`-based commands are executed as object instances, not as static implementations.
 
+The above cli can then be executed.  Below I assume that the application is packaged in an executable jar named like the cli implementation class.  You can also execute the Class from your development environment.
+
+First we execute the plain program without any parameters ...
+```
+> java -jar Demo.jar
+Demo
+The following commands are supported:
+add: int, int
+concat: String, String
+>
+```
+A help page is printed, describing the supported subcommands 'add' and 'concat' and their respective parameters. Pretty cool.  
+
+Now let's try the 'add' command ...
+```
+> java -jar Demo.jar add 301 12
+313
+>
+```
+Adds the numbers and prints the result.  Pretty much what we expected.  What happened behind the scenes?  `CliApplication` parsed the command line, found 'add' as the command selector which matched the @Command-annotated operation 'add'.  The remaining arguments from the command line were then converted to the parameter types expected by `add(int a, int b)` and the operation was called.
+
+
+
+
+
 ## Command Line Parameter Parsing
 One implementation goal of `CliApplication` is to offer a way to map a given command line to a corresponding operation call in the implementation of the command.
 
