@@ -21,7 +21,8 @@ The class has to extend `org.smack.application.CliApplication`.  This makes the 
 
 Then mark the operations that should be callable from the command line with the `@Command`-annotation.  
 
-Finally, the main function implementation does always follow the pattern shown in the code below – call `CliApplication.launch( ... )` passing a reference to your class' constructor and the command line parameters.
+Finally, the main function implementation does always follow the pattern shown in the code below – call `CliApplication.launch( ... )` passing a reference to your class' constructor and the command line parameters.  
+
 The following code gives an overview on all of the items above.
 
 ```
@@ -30,7 +31,14 @@ The following code gives an overview on all of the items above.
  */
 public final class Demo extends CliApplication {
  
+    @Command
+    public add( int a, int b )
+    {
+        System.out.println( a + b );
+    }
+
     ...
+
     public static void main(String[] argv)
     {
         launch( Demo::new, argv );
