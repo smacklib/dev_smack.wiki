@@ -86,6 +86,9 @@ But how about errors?  Let's try to 'add' 1 and 'two' ...
 Command 'add' failed. Cannot convert 'two' to integer.
 >
 ```
+A great error message for zero lines error handling in our cli implementation!
+
+So we are through with the basics. Looks good so far, ain't it? :)
 
 
 
