@@ -4,19 +4,27 @@ Consuming Smack using Maven consists of the following configurations:
 
 Add the repository to the distributionManagement element:
 ```
-  <distributionManagement>
-
   ...
-
-   <repository>
-     <id>github</id>
-     <name>GitHub Apache Maven Packages</name>
-     <url>https://maven.pkg.github.com/smacklib/dev_smack</url>
-   </repository>
-
-   ...
-
+  <distributionManagement>
+    ...
+    <repository>
+      <id>github</id>
+      <name>GitHub Apache Maven Packages</name>
+      <url>https://maven.pkg.github.com/smacklib/dev_smack</url>
+    </repository>
+    ...
   </distributionManagement>
+  ...
+  <dependencies>
+    ...
+    <dependency>
+      <groupId>micbinz</groupId>
+      <artifactId>smack</artifactId>
+      <version>11.398</version>
+    </dependency>
+    ...
+  </dependencies>
+  ...
 ```
 
 ### In Maven settings.xml
