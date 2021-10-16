@@ -1,4 +1,5 @@
 * [CliApplication](https://github.com/smacklib/dev_smack/wiki/Using-CliApplication)
+* [CliApplication](smacklib/dev_smack/wiki/Using-CliApplication)
 * XML Support
 * Resource management and localization.
 * Misc
