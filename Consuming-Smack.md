@@ -2,7 +2,7 @@ Consuming Smack using Maven consists of the following configurations:
 
 ### In the pom.xml file of the consuming application
 
-Add the repository to the distributionManagement element:
+(1) Add the repository to the distributionManagement element:
 ```
   <distributionManagement>
     ...
@@ -14,7 +14,7 @@ Add the repository to the distributionManagement element:
     ...
   </distributionManagement>
 ```
-... and add the actual dependency for smack:
+(2) Add the actual dependency for smack:
 ```
   <dependencies>
     ...
