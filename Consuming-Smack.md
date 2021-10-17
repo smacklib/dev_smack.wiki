@@ -14,7 +14,7 @@ Consuming Smack using Maven consists of the following configurations:
     ...
   </distributionManagement>
 ```
-(2) Add the actual dependency for smack:
+(2) Add the actual dependency on smack:
 ```
   <dependencies>
     ...
