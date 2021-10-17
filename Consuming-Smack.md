@@ -4,7 +4,6 @@ Consuming Smack using Maven consists of the following configurations:
 
 Add the repository to the distributionManagement element:
 ```
-  ...
   <distributionManagement>
     ...
     <repository>
@@ -26,7 +25,6 @@ Add the repository to the distributionManagement element:
     </dependency>
     ...
   </dependencies>
-  ...
 ```
 
 ### In Maven settings.xml
