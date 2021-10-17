@@ -5,4 +5,4 @@
 * Resource management and localization.
 * Misc
 
-* [CliApplication](Using-CliApplication)
+* [Consuming Smack](Consuming-Smack)
