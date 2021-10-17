@@ -14,7 +14,9 @@ Add the repository to the distributionManagement element:
     </repository>
     ...
   </distributionManagement>
-  ...
+```
+... and add the actual dependency for smack:
+```
   <dependencies>
     ...
     <dependency>
