@@ -93,6 +93,13 @@ So we are through with the basics. Looks good so far, ain't it? :)
 
 
 
+# Reference
+
+## The application class
+### Using `CliApplication` as a base class.
+* Inherit from `CliApplication` and mark commands with the `@Command` annotation.
+### Using no inheritance
+* Implement a class that does not inherit from `CliApplication`, mark commands with the `@Command` annotation.
 
 ## Command Line Parameter Parsing
 One implementation goal of `CliApplication` is to offer a way to map a given command line to a corresponding operation call in the implementation of the command.
