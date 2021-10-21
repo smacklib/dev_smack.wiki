@@ -2,7 +2,12 @@
 
 # Application Context
 
-## ApplicationContext 
+## ApplicationContext
+### Pathes
+
+* {userHome}/.appName
+* {userHome}/.appName/log
+
 ### Properties
 
 * id - the unique id of the application.
