@@ -12,8 +12,10 @@
   * Not to be displayed in UIs.
 
 * name - A displayable name for the Application.
+  * To be used in the ui.
 
 * vendor id - unique vendor id.
- * Technically similar to the application id.
+  * Technically similar to the application id.
 
 * vendor name 
+  * To be used in the ui.
