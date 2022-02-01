@@ -1,6 +1,6 @@
 # CachedHolder
 
-Goal is to centralise code sections like:
+Goal is to change code sections like:
 ```
 private String _value;
 
@@ -8,6 +8,7 @@ String getValue() {
   if ( _value == null )
     _value = constructValue();
   return _value;
+}
 ```
 to
 ```
