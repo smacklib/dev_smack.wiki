@@ -12,7 +12,8 @@ String getValue() {
 ```
 to
 ```
-private CachedHolder<String> _value = new CachedHolder<>( this::constructValue );
+private CachedHolder<String> _value =
+    new CachedHolder<>( this::constructValue );
 
 String getValue() {
   return _value.get();
