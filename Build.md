@@ -31,10 +31,11 @@ In addition make sure that you configured repository access as described on the 
 ```
 
 # Windows and Java
-A problem on Windows is that the default path to JAVA_HOME does contain spaces.  A solution is to create a directory `c:\links` and place softlinks to the respective Java installations there.  The command to use is `mklink`.  See the example below:
+A problem on Windows is that the default path to $JAVA_HOME does contain spaces.  A solution is to create a directory `c:\links` and place junktions to the respective Java installations there.  The command to use is `mklink`.  See the example below:
 
-`mklink c:\links\jdk11 "c:\Program Files\Amazon Coretto\jdk11.0.7_10"`  
-`set JAVA_HOME=c:\links\jdk11`  
-`PATH=%JAVA_HOME%\bin`  
+`mklink c:\links\jdk11 /J "c:\Program Files\Amazon Coretto\jdk11.0.7_10"`  
+`set JAVA_HOME=c:\links\jdk11` -- Define this in the system environment variables.  
+`PATH=%JAVA_HOME%\bin` -- Define in user environment variables.  
 
 Note that for switching jdks `PATH` as well as `JAVA_HOME` need to be updated.
+
