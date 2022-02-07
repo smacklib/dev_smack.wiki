@@ -6,8 +6,6 @@ See [Kevlin Henney](https://www.youtube.com/watch?v=SUIUZ09mnwM).
 * Use column formatting.
 * 80 characters line length.
 
-* Column coding
-* Short 
 # Application Context
 
 ## ApplicationContext
