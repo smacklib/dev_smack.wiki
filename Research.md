@@ -1,8 +1,10 @@
 * Follow https://github.community/t/download-from-github-package-registry-without-authentication/14407/44
 
 # Coding style
+See [Kevlin Henney](https://www.youtube.com/watch?v=SUIUZ09mnwM).
 
-See [x](https://www.youtube.com/watch?v=SUIUZ09mnwM)
+* Use column formatting.
+* 80 characters line length.
 
 * Column coding
 * Short 
