@@ -139,11 +139,12 @@ After this simple setup, it is possible to execute the above on the command line
 
 ```
 beeme@wonderland:~/lab$ ./SmackSample
-SmackSample
+mackSample -- A Java-based script implementation using Smack.
 The following commands are supported:
 add: int, int
+    Add two numbers.
 subtract: int, int
-[TimeProbe:1 - 00:00:00.020...]
+    Subtract two numbers.
 beeme@wonderland:~/lab$ ./SmackSample subtract 0 313
 -313
 [TimeProbe:1 - 00:00:00.019...]
