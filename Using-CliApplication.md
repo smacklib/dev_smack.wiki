@@ -138,19 +138,19 @@ chmod +x SmackSample
 After this simple setup, it is possible to execute the above on the command line:
 
 ```
-micbinz@wonderland:~/svn/images$ ./SmackSample
+beeme@wonderland:~/lab$ ./SmackSample
 SmackSample
 The following commands are supported:
 add: int, int
 subtract: int, int
 [TimeProbe:1 - 00:00:00.020...]
-micbinz@wonderland:~/svn/images$ ./SmackSample subtract 0 313
+beeme@wonderland:~/lab$ ./SmackSample subtract 0 313
 -313
 [TimeProbe:1 - 00:00:00.019...]
-micbinz@wonderland:~/svn/images$ ./SmackSample add 13 300
+beeme@wonderland:~/lab$ ./SmackSample add 13 300
 313
 [TimeProbe:1 - 00:00:00.021...]
-micbinz@wonderland:~/svn/images$
+beeme@wonderland:~/lab$
 ```
 
 
