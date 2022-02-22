@@ -147,13 +147,10 @@ subtract: int, int
     Subtract two numbers.
 beeme@wonderland:~/lab$ ./SmackSample subtract 0 313
 -313
-[TimeProbe:1 - 00:00:00.019...]
 beeme@wonderland:~/lab$ ./SmackSample add 13 300
 313
-[TimeProbe:1 - 00:00:00.021...]
 beeme@wonderland:~/lab$
 ```
-
 
 # Reference
 
