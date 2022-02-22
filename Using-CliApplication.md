@@ -105,15 +105,19 @@ If this is done, smack can be used in Java code that is executed as a source cod
 
 import org.smack.util.*;
 import org.smack.application.*;
+import org.smack.application.CliApplication.Named;
 
+@Named( description="A Java-based script implementation using Smack." )
 public final class SmackSample extends CliApplication
 {
-    @Command
-    public void add( int a, int b )
+    @Command( description="Add two numbers." )
+    public void add( 
+        int a, int b )
     {
         out( "%s%n", a + b );
     }
-    @Command
+
+    @Command( description="Subtract two numbers." )
     public void subtract( int a, int b )
     {
         out( "%s%n", a - b );
@@ -121,11 +125,7 @@ public final class SmackSample extends CliApplication
 
     public static void main(String[] argv) 
     {
-        TimeProbe t = new TimeProbe().start();
-
         launch( SmackSample::new, argv );
-
-        System.out.println( t );
     }
 }
 ```
