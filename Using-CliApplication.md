@@ -119,15 +119,14 @@ public final class SmackSample extends CliApplication
         out( "%s%n", a - b );
     }
 
-public static void main(String[] argv) 
-{
-    TimeProbe t = new TimeProbe().start();
+    public static void main(String[] argv) 
+    {
+        TimeProbe t = new TimeProbe().start();
 
-    launch( HelloJavaScripts::new, argv );
+        launch( SmackSample::new, argv );
 
-     System.out.println("Hello, Java scripts!");
-     System.out.println( t );
-}
+        System.out.println( t );
+    }
 }
 ```
 Add the execute permission to the file:
@@ -136,6 +135,11 @@ Add the execute permission to the file:
 chmod +x SmackSample
 ```
 
+After this simple setup, it is possible to execute the above on the command line:
+
+```
+sample here
+```
 
 
 # Reference
