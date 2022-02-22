@@ -139,7 +139,7 @@ After this simple setup, it is possible to execute the above on the command line
 
 ```
 beeme@wonderland:~/lab$ ./SmackSample
-mackSample -- A Java-based script implementation using Smack.
+SmackSample -- A Java-based script implementation using Smack.
 The following commands are supported:
 add: int, int
     Add two numbers.
