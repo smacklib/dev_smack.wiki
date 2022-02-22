@@ -90,6 +90,51 @@ A great error message for zero lines error handling in our cli implementation!
 
 So we are through with the basics. Looks good so far, ain't it? :)
 
+# CliApplication scripting
+
+It is possible to write Java applications that use smack::java and can be executed directly from the command line.  This is tested on Linux.
+
+A key element is that the `CLASSPATH` environment variable needs to be defined and refer to the smack jar-file.
+```
+export CLASSPATH=~/svn/dev_smack/target/smack-11.406.jar
+```
+If this is done, smack can be used in Java code that is executed as a source code script from the command line.  Place the following code in a file named `SmackSample`:
+
+```
+#!/usr/bin/java --source 11
+
+import org.smack.util.*;
+import org.smack.application.*;
+
+public final class SmackSample extends CliApplication
+{
+    @Command
+    public void add( int a, int b )
+    {
+        out( "%s%n", a + b );
+    }
+    @Command
+    public void subtract( int a, int b )
+    {
+        out( "%s%n", a - b );
+    }
+
+public static void main(String[] argv) 
+{
+    TimeProbe t = new TimeProbe().start();
+
+    launch( HelloJavaScripts::new, argv );
+
+     System.out.println("Hello, Java scripts!");
+     System.out.println( t );
+}
+}
+```
+Add the execute permission to the file:
+
+```
+chmod +x SmackSample
+```
 
 
 
