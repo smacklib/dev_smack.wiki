@@ -92,7 +92,7 @@ So we are through with the basics. Looks good so far, ain't it? :)
 
 # CliApplication scripting
 
-It is possible to write Java applications that use smack::java and can be executed directly from the command line.  This is tested on Linux.
+It is possible to write Java applications that use smack::java and can be executed directly from the command line.  This technique is described in [JEP-330](http://openjdk.java.net/jeps/330).
 
 A key element is that the `CLASSPATH` environment variable needs to be defined and refer to the smack jar-file. [Download the smack jar from here ...](https://github.com/orgs/smacklib/packages?repo_name=dev_smack)
 ```
