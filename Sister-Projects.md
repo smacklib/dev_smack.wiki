@@ -1,4 +1,4 @@
-There are some aqdd-on projects that offer functionality extending core smack:
+There are some add-on projects that offer functionality extending core smack:
 
 * [Smack Jfx](https://github.com/smacklib/dev_smack_jfx) : JavaFX extensions for smack
 * [Smack Swing](https://github.com/smacklib/dev_smack_swing) : Swing extensions for smack
