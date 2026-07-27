@@ -44,14 +44,14 @@ Building MMT requires the following applications to be installed on the build sy
 Generate a personal access token (PAT) on GitHub
 
 * On the main GitHub page, select your avatar (the icon representing your identity) at top right of the page.
-* Select 'Settings' (near the bottom of the long list). This opens your personal account page that also shows your account name in the headline.
-* Select 'Developer Settings' (again near the bottom).
-* In the next page select 'Personal access tokens' -> 'Tokens (classic)'
-* A page shows, offering a combo box 'Generate new token' in the top line.
-* In the combo box select 'Generate new token (classic)'.
+* Select **Settings** (near the bottom of the long list). This opens your personal account page that also shows your account name in the headline.
+* Select **Developer Settings** (again near the bottom).
+* In the next page select **Personal access tokens' -> 'Tokens (classic)**
+* A page shows, offering a combo box **Generate new token** in the top line.
+* In the combo box select **Generate new token (classic)**.
 * In the following page add a note, configure the token expiration.
-* Select the scope read:packages.
-* Finally press the 'Generate token' button at the bottom of the page.
+* Select the scope **read:packages**.
+* Finally press the **Generate token** button at the bottom of the page.
 * In the following page the new token is shown. Note: The token is shown only one time! Copy the token.
 * Extend the Maven config at HOME/.m2/settings.xml by adding the definition below.  Configure your Github-account-name and the pat from above.
 
