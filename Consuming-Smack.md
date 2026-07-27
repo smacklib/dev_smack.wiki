@@ -29,10 +29,6 @@ Consuming Smack using Maven consists of the following configurations:
 
 ## Preconditions
 
-This page is for developers.
-
-## Preconditions
-
 A valid [GitHub](https://github.com/) account is required.  Create one and log in.
 
 Building MMT requires the following applications to be installed on the build system:
@@ -40,7 +36,6 @@ Building MMT requires the following applications to be installed on the build sy
 * [Git](https://git-scm.com/downloads)
 * [Coretto JDK 21](https://docs.aws.amazon.com/corretto/latest/corretto-21-ug/downloads-list.html)
 * [Maven 3.9.9](https://maven.apache.org/download.cgi)
-* Wix toolset -- Required for Windows Installer
 
 ## Configuration
 
