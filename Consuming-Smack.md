@@ -40,6 +40,7 @@ Building MMT requires the following applications to be installed on the build sy
 ## Configuration
 
 ### Maven
+The Maven configuration is required to download the Smack maven packages from GitHub.
 
 Generate a personal access token (PAT) on GitHub
 
